@@ -158,11 +158,13 @@ header .navbar .navbox nav a:hover {
   color: #ffffff;
   justify-content: center;
   align-items: center;
+  cursor: pointer;
 }
 #contact ul li h5 {
   margin: 10px 0;
   border-radius: 10px;
   color: #ffffff;
+  cursor: pointer;
 }
 #contact .box {
   background: #380979;
@@ -182,4 +184,6 @@ header .navbar .navbox nav a:hover {
 #contact .box .minibox input {
   width: 300px;
   height: 60px;
+  background: #1f1449;
+  color: #c0c1ee;
 }/*# sourceMappingURL=style.css.map */
