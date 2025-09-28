@@ -1,13 +1,96 @@
 body {
-  font-family: 'Dosis', sans-serif;
+  font-family: "Dosis", sans-serif;
   font-weight: 500;
 }
 
 a {
   color: orange;
 }
-
 a:hover {
   color: black;
 }
-/*# sourceMappingURL=style.css.map */
+
+header {
+  padding: 8px 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  width: 100%;
+  background: #020024;
+  background: linear-gradient(90deg, rgb(2, 0, 36) 0%, rgb(9, 9, 121) 35%, rgb(0, 212, 255) 100%);
+}
+header .navbar .iconbox i {
+  font-size: 30px;
+  color: #4fb7dc;
+  margin-y: 10px;
+  cursor: pointer;
+}
+header .navbar .navbox nav a {
+  font-size: 18px;
+  color: #ffffff;
+  margin: 0 10px;
+  cursor: pointer;
+}
+header .navbar .navbox nav a:hover {
+  color: #7ed0ee;
+}
+header .navbar .navbox nav .bord {
+  background: #00D4FF;
+  background: linear-gradient(90deg, rgb(0, 212, 255) 6%, rgb(9, 9, 121) 100%);
+  padding: 9px 12px;
+  border-radius: 40px;
+}
+header .navbar .navbox nav .bord:hover {
+  background: rgba(79, 109, 241, 0.4117647059);
+  color: #020024;
+}
+
+#home {
+  padding: 120px 0 60px;
+  display: flex;
+  background: #020024;
+  background: linear-gradient(90deg, rgb(2, 0, 36) 0%, rgb(9, 9, 121) 35%, rgb(0, 212, 255) 100%);
+  display: flex;
+  align-items: center;
+}
+#home .textbox h2 {
+  color: #ffffff;
+  width: 350px;
+  font-size: 80px;
+}
+#home .textbox h4 {
+  color: #868a96;
+  font-size: 60px;
+}
+#home .btn .butt {
+  background: #00D4FF;
+  background: linear-gradient(90deg, rgb(0, 212, 255) 6%, rgb(9, 9, 121) 100%);
+  border-radius: 10px;
+  margin: 40px 0;
+  padding: 8px 25px;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+#aboutme {
+  padding: 90px 0;
+  display: flex;
+  background: #020024;
+  background: linear-gradient(90deg, rgb(2, 0, 36) 0%, rgb(9, 9, 121) 35%, rgb(0, 212, 255) 100%);
+  display: flex;
+  align-items: center;
+}
+#aboutme .imgbox {
+  border: 10px solid #00D4FF;
+  height: 355px;
+  width: 200px;
+  padding: 8px 0 0 10px;
+  border-radius: 8px;
+}
+#aboutme .imgbox img {
+  height: 360px;
+  border-radius: 4px;
+}/*# sourceMappingURL=style.css.map */
