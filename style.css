@@ -37,8 +37,8 @@ header .navbar .navbox nav a:hover {
   color: #7ed0ee;
 }
 header .navbar .navbox nav .bord {
-  background: #00D4FF;
-  background: linear-gradient(90deg, rgb(0, 212, 255) 6%, rgb(9, 9, 121) 100%);
+  background: #9091e8;
+  background: radial-gradient(circle, rgb(144, 145, 232) 0%, rgb(10, 95, 207) 100%);
   padding: 9px 12px;
   border-radius: 40px;
 }
@@ -57,7 +57,7 @@ header .navbar .navbox nav .bord:hover {
 }
 #home .textbox h2 {
   color: #ffffff;
-  width: 350px;
+  width: 50%;
   font-size: 80px;
 }
 #home .textbox h4 {
@@ -92,5 +92,24 @@ header .navbar .navbox nav .bord:hover {
 }
 #aboutme .imgbox img {
   height: 360px;
-  border-radius: 4px;
+  borhomeder-radius: 4px;
+}
+#aboutme .textbox h1 {
+  font-size: 65px;
+  color: #ffffff;
+}
+#aboutme .textbox h4 {
+  font-size: 20px;
+  color: #c8d5fa;
+  margin: 40px 0;
+}
+#aboutme .btnbox .left, #aboutme .btnbox .right {
+  background: #9091e8;
+  background: radial-gradient(circle, rgb(144, 145, 232) 0%, rgb(10, 95, 207) 100%);
+  border-radius: 10px;
+  padding: 8px 22px;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 20px;
+  margin-right: 50px;
 }/*# sourceMappingURL=style.css.map */
